@@ -1,4 +1,5 @@
-#pragma once
+#ifndef SS_GAME_H
+#define SS_GAME_H
 
 #include <SFML/Graphics.hpp>
 #include <string>
@@ -40,6 +41,7 @@ namespace game {
 
 	};
 }
+#endif 
 
 
 
