@@ -15,7 +15,7 @@ namespace game
 			setup_menu_context(); //calls it to build the actual menu
 		}
 	void MainMenu::start() {
-		_window.setFrameLimit(60); //60 frames per second
+		_window.setFramerateLimit(60); //60 frames per second
 		while (_window.isOpen()) { //game loop
 			if(_is_exit_requested) {
 				_window.close();
