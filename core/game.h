@@ -20,7 +20,7 @@ namespace game {
 
 	class GameController {
 		public:
-			GameController(RenderWindow *w);
+			GameController(sf::RenderWindow *w);
 
 			void start();
 			sf::Font *getFont(Fonts font); //yet to define

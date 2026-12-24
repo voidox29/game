@@ -28,12 +28,12 @@ void game::Snake::drawSnake() {
 }
 
 bool game::Snake::died() {
-	for(int i=BOX_SIZE / (movementScale / 0); i < snake_length; ++i) {
+	for(int i=BOX_SIZE / (movementScale); i < snake_length; ++i) {
 		if(checkCollision(body[0], body[i]))
 			return true;
 	}
 
-	int x = body[0].getGlobalBounds().left, y = body[0].getGlobalBounds().top;
+	int x = body[0].getGlobalBounds().position.x, y = body[0].getGlobalBounds().position.y;
 	int mx = screen->getSize().x, my = screen->getSize().y;
 	return (x>mx || x<0) || (y>my||y<0);
 }
@@ -60,7 +60,7 @@ void game::Snake::moveSnake(sf::Vector2<int> direction) {
 	std::list<sf::Vector2<int>>::iterator i = snake_direction_list.begin();
 	int index = 0;
 	while(i!=snake_direction_list.end() && index < snake_length) {
-		body[index].move(movementScale * (*i).x, movementScale * (*i).y);
+		body[index].move({movementScale * (*i).x, movementScale * (*i).y});
 		index++;
 		i++;
 	}

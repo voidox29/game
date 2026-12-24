@@ -18,13 +18,13 @@ namespace game {
 	void GameController::gameLoop() {
 		bool loopInvariant = true;
 		sf::Vector2<int> direction(-1, 0);
-		sf::Vector2<int> nextDirection = direction;
+		
 		scale = 5;
 		/*hard to undersstand this one */
-		std::make_unique_ptr<Food> food = 
+		std::unique_ptr<Food> food = 
 			std::make_unique<Food>(screen, snake.getNextFoodLocation());
 	
-	screen->setFrameRateLimit(60);
+
 	
 	
 	
@@ -43,7 +43,7 @@ namespace game {
 					} else if (event.key.code == sf::Keyboard::Left) {
 						direction.x = -1;
 						direction.y = 0;
-					} else if (event.key.code == sf::Keyboard::right) {
+					} else if (event.key.code == sf::Keyboard::Right) {
 						direction.x = 1;
 						direction.y = 0;
 					}

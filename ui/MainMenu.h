@@ -5,7 +5,7 @@
 #include <functional>
 
 #include <memory>
-#include "game_menu/game_menu.h"
+#include "game_menu.h"
 namespace game
 {
 	class MainMenu
