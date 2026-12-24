@@ -18,14 +18,14 @@ namespace game {
 		std::mt19937 gen;
 
 		public:
-		Random() gen(rd());
+		Random(): gen(rd());
 
 		int getRandomNum(int low, int up)
 		{
-			std::uniform_int_distribtion<> distrib(low, up}
+			std::uniform_int_distribution<> distrib(low, up);
 			return distrib(gen);
 		
 	};
 
-
+#endif
 

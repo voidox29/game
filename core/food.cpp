@@ -13,7 +13,7 @@ sf::RectangleShape game::Food::getFood() {
 }
 
 void game::Food::drawFood() {
-	screen.draw(food);
+	screen->draw(food);
 }
 
 
