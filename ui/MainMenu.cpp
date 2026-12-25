@@ -35,7 +35,7 @@ namespace game
 		}
 		}
 	void MainMenu::setup_menu_context() {
-		_font.loadFromFile("sansation.ttf");
+		_font.openFromFile("sansation.ttf");
 		game_menu::Style style{.TitleFont = &_font,
 			.ItemFont = &_font,
 			.TitleFontSize = 36,
