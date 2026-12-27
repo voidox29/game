@@ -1,7 +1,7 @@
 
 
 #include "game.h"
-
+#include <stdlib>
 #include <iostream>
 #include <memory>
 #include <random>
@@ -28,24 +28,19 @@ void GameController::gameLoop() {
   while (loopInvarient) {
     setupScene();
     food->drawFood();
-    sf::Event event;
-    while (screen->pollEvent(event)) {
-      if (event.type == sf::Event::KeyReleased) {
-        if (event.key.code == sf::Keyboard::Up) {
-          direction.y = -1;
-          direction.x = 0;
-        } else if (event.key.code == sf::Keyboard::Down) {
-          direction.y = 1;
-          direction.x = 0;
-        } else if (event.key.code == sf::Keyboard::Left) {
-          direction.x = -1;
-          direction.y = 0;
-        } else if (event.key.code == sf::Keyboard::Right) {
-          direction.x = 1;
-          direction.y = 0;
+   while (const std::optional event = screen->pollEvent()) {
+      if (const auto *key = event->getIf<sf::Event::KeyReleased>()) {
+        if (key->code == sf::Keyboard::Key::Up) {
+          direction = {0, -1};
+        } else if (key->code == sf::Keyboard::Key::Down) {
+          direction = {0, 1};
+        } else if (key->code == sf::Keyboard::Key::Left) {
+          direction = {-1, 0};
+        } else if (key->code == sf::Keyboard::Key::Right) {
+          direction = {1, 0};
         }
       }
-      if (event.type == sf::Event::Closed) {
+      if (event->is<sf::Event::Closed>()) {
         exit(0);
       }
     } // event loop
@@ -69,7 +64,8 @@ void GameController::setupScene() {
 }
 
 bool checkCollision(const sf::RectangleShape &a, const sf::RectangleShape &b) {
-  return a.getGlobalBounds().intersects(b.getGlobalBounds());
+  //return a.getGlobalBounds().intersects(b.getGlobalBounds());
+  return a.getGlobalBounds().findIntersection(b.getGlobalBounds()).has_value();
 }
 
 sf::RectangleShape getRectangleAt(sf::Vector2f location, sf::Color color) {
