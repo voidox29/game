@@ -21,9 +21,11 @@ namespace game
 				_window.close();
 				break;
 			}
-			sf::Event event;
-			while (_window.pollEvent(event)) {
-				if(event.type == sf::Event::Closed) {
+			// sf::Event event;
+			// while (_window.pollEvent(event)) {
+			// 	if(event.type == sf::Event::Closed) {
+			while (const std::optional event = _window.pollEvent()) {
+				if(event->is<sf::Event::Closed>()) {
 					_is_exit_requested = true;
 					break;
 				}
