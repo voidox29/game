@@ -1,7 +1,7 @@
 
 
 #include "game.h"
-#include <stdlib>
+#include <cstdlib>
 #include <iostream>
 #include <memory>
 #include <random>
