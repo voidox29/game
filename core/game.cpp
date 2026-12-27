@@ -21,7 +21,7 @@ void GameController::start() {
 
 void GameController::gameLoop() {
   bool loopInvarient = true;
-  sf::Vector2<int> direction(-1, 0);
+  sf::Vector2<int> direction(0, 0);
   scale = 5;
   std::unique_ptr<Food> food =
       std::make_unique<Food>(screen, snake.getNextFoodLocation());
