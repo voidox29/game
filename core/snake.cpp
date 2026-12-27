@@ -43,6 +43,7 @@ bool game::Snake::died() {
 	int mx = screen->getSize().x, my = screen->getSize().y;
 	return (x>mx || x<0) || (y>my||y<0);
 }
+}
 
 bool game::Snake::ateFood(Food *fd) {
 	if(updateLength) {
