@@ -29,7 +29,7 @@ namespace game
 					_is_exit_requested = true;
 					break;
 				}
-				menu_handle_event(_current_menu, event);
+				menu_handle_event(_current_menu, *event);
 			}
 			_window.clear();
 			menu_render(_current_menu);
