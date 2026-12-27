@@ -14,8 +14,12 @@ game::Snake::Snake(sf::RenderWindow *w) { //namespace game -> class snake initia
 	int y =
 		rand.getRandomInt(screen->getSize().y / 4, screen->getSize().y * 3 / 4);
 	{
+		/* body.push_back(getRectangleAt(sf::Vector2f(x, y), colorHead));
+		snake_direction_list.push_front(sf::Vector2<int>(-1, 0)); */
 		body.push_back(getRectangleAt(sf::Vector2f(x, y), colorHead));
 		snake_direction_list.push_front(sf::Vector2<int>(-1, 0));
+		body.push_back(getRectangleAt(sf::Vector2f(x + movementScale, y), colorBody));
+		snake_direction_list.push_back(sf::Vector2<int>(-1, 0));
 	}
 	updateLength = false;
 }
@@ -28,7 +32,9 @@ void game::Snake::drawSnake() {
 }
 
 bool game::Snake::died() {
-	for(int i=BOX_SIZE / (movementScale); i < snake_length; ++i) {
+	/* for(int i=BOX_SIZE / (movementScale); i < snake_length; ++i) */
+		for(int i=2 * BOX_SIZE / (movementScale); i < snake_length; ++i) {
+		{
 		if(checkCollision(body[0], body[i]))
 			return true;
 	}
