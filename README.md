@@ -7,7 +7,9 @@ Dependencies Required:
 + sfml v3.0 (minimum) 
 
 1. Install sfml libraries on Linux (Debian):
-```sudo apt-get install libsfml-dev ```
+```
+sudo apt-get install libsfml-dev 
+```
 2. Download the repository
 3. Run locally: 
 ```
