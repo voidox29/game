@@ -1,11 +1,21 @@
-# A gaming interface developed using C++ 
-based on [sfml-snake] 
+# Snake game
+A snake game developing using C++ and its libraries (SFML) based on [sfml-snake] 
 by Sidhin S Thomas (c) 2016, licensed under GPL v3.
 
-Dependencies Required:
-+ g++ compiler
-+ sfml v3.0 (minimum) 
+## Modifications
++ Upgraded the code to be compatible with the latest SFML version (3.0.2).
++ Removed the non - essential files to reduce complexity.
+  
+## Get Started
+Getting started is fairly simple with minimal possible steps.
 
+### Dependencies Required:
+Since, CMakeLists.txt is purged the project only runs on Linux.
+
++ g++ compiler
++ SFMl v3.0 (minimum)
+  
+### Steps:
 1. Install sfml libraries on Linux (Debian):
 ```
 sudo apt-get install libsfml-dev 
@@ -16,6 +26,18 @@ sudo apt-get install libsfml-dev
 g++ -std=c++20 -I. main.cpp core/*.cpp ui/*.cpp -lsfml-graphics -lsfml-window -lsfml-system -o snake && ./snake
 
 ```
+## Tech Stack:
 
++ g++ compiler
++ Linux (Ubuntu 26.04.2 LTS) CLI
++ Vim as text editor
++ C++
+  
+## Upcoming updates: 
+These are some features I wish to include. 
 
++ Sound
++ Multiple fonts
+
+Help and/or constructive critiques are welcomed. 
 
