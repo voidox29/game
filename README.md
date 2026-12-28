@@ -22,6 +22,7 @@ sudo apt-get install libsfml-dev
 ```
 For your Operating System, refer the documentation:
 <https://www.sfml-dev.org/tutorials/3.1/#getting-started>
+
 2. Clone the repository. 
 3. Run locally: 
 ```
