@@ -10,7 +10,7 @@ by Sidhin S Thomas (c) 2016, licensed under GPL v3.
 Getting started is fairly simple with minimal possible steps.
 
 ### Dependencies Required:
-Since, CMakeLists.txt is purged the project only runs on Linux.
+Since, CMakeLists.txt is purged, the project only runs on Linux.
 
 + g++ compiler
 + SFMl v3.0 (minimum)
@@ -20,7 +20,7 @@ Since, CMakeLists.txt is purged the project only runs on Linux.
 ```
 sudo apt-get install libsfml-dev 
 ```
-2. Download the repository
+2. Clone the repository. 
 3. Run locally: 
 ```
 g++ -std=c++20 -I. main.cpp core/*.cpp ui/*.cpp -lsfml-graphics -lsfml-window -lsfml-system -o snake && ./snake
