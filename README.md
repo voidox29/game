@@ -13,7 +13,7 @@ Getting started is fairly simple with minimal possible steps.
 Since, CMakeLists.txt is purged, the project only runs on Linux.
 
 + g++ compiler
-+ SFMl v3.0 (minimum)
++ SFML v3.0 (minimum)
   
 ### Steps:
 1. Install sfml libraries on Linux (Debian):
