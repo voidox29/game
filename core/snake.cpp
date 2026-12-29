@@ -34,7 +34,7 @@ void game::Snake::drawSnake() {
 bool game::Snake::died() {
 	/* for(int i=BOX_SIZE / (movementScale); i < snake_length; ++i) */
 		for(int i=2 * BOX_SIZE / (movementScale); i < snake_length; ++i) {
-		{
+		
 		if(checkCollision(body[0], body[i]))
 			return true;
 	}
@@ -43,7 +43,7 @@ bool game::Snake::died() {
 	int mx = screen->getSize().x, my = screen->getSize().y;
 	return (x>mx || x<0) || (y>my||y<0);
 }
-}
+
 
 bool game::Snake::ateFood(Food *fd) {
 	if(updateLength) {
