@@ -54,7 +54,7 @@ void GameController::gameLoop() {
       food.reset(new Food(screen, snake.getNextFoodLocation()));
     }
     screen->display();
-    screen->setFramerateLimit(60);
+    screen->setFramerateLimit(30);
   }
 } // gameLoop()
 
