@@ -35,6 +35,12 @@ g++ -std=c++20 -I. main.cpp core/*.cpp ui/*.cpp -lsfml-graphics -lsfml-window -l
 + Linux (Ubuntu 26.04.2 LTS) CLI
 + Vim as text editor
 + C++
+
+## Images: 
+
+(https://github.com/voidox29/game/blob/main/images/Screenshot%20From%202026-12-29%2021-28-50.png)
+
+(https://github.com/voidox29/game/blob/main/images/Screenshot%20From%202026-12-29%2021-29-04.png)
   
 ## Upcoming updates: 
 These are some features I wish to include. 
